@@ -7,9 +7,7 @@ class ResetPassword extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.orangeAccent,
       appBar: AppBar(
-        backgroundColor: Colors.orange,
         title: const Text('Reset password'),
       ),
       body: Center(
@@ -30,14 +28,6 @@ class ResetPassword extends StatelessWidget {
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.amberAccent,
-                    foregroundColor: Colors.black,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadiusGeometry.circular(4),
-                      side: const BorderSide(color: Colors.white30, width: 4),
-                    ),
-                  ),
                   child: const Text('Reset'),
                   onPressed: () {
                     showNotImplementedDialog(context);
@@ -48,14 +38,6 @@ class ResetPassword extends StatelessWidget {
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.amberAccent,
-                    foregroundColor: Colors.black,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadiusGeometry.circular(4),
-                      side: const BorderSide(color: Colors.white30, width: 4),
-                    ),
-                  ),
                   child: const Text('Back'),
                   onPressed: () {
                     Navigator.pop(context);

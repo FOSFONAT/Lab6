@@ -7,9 +7,7 @@ class SingUp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.orangeAccent,
       appBar: AppBar(
-        backgroundColor: Colors.orange,
         title: const Text('Sing Up'),
       ),
       body: Center(
@@ -19,7 +17,7 @@ class SingUp extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Image.asset('images/Orange.png',
+              Image.asset('assets/images/orange.png',
                   width: 200,
                   height: 200,
                   fit: BoxFit.cover),
@@ -49,14 +47,6 @@ class SingUp extends StatelessWidget {
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.amberAccent,
-                    foregroundColor: Colors.black,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadiusGeometry.circular(4),
-                      side: const BorderSide(color: Colors.white30, width: 4),
-                    ),
-                  ),
                   child: const Text('Sing Up'),
                   onPressed: () {
                     showNotImplementedDialog(context);
@@ -67,14 +57,6 @@ class SingUp extends StatelessWidget {
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.amberAccent,
-                    foregroundColor: Colors.black,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadiusGeometry.circular(4),
-                      side: const BorderSide(color: Colors.white30, width: 4),
-                    ),
-                  ),
                   child: const Text('Back'),
                   onPressed: () {
                     Navigator.pop(context);
